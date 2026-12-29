@@ -1,0 +1,5 @@
+# installation
+
+---
+
+pip install langchain langchain-openai langchain-community langgraph python-dotenv faiss-cpu pypdf
